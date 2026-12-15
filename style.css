@@ -22,7 +22,7 @@
     display:grid;
    grid-template-columns:1fr 1fr 1fr;
    margin-top:30px;
-   row-gap:40px
+   row-gap:40px;
 }
 
 
@@ -40,5 +40,34 @@
 }
 .end{
     font-size:20px;
-    color:#d13226;
+    color:black;
+}
+.word{
+    color:red;
+    text-decoration:underline;
+}
+.search{
+    position:relative;
+    cursor:pointer;
+}
+.search .tooltip{
+    position:absolute;
+    bottom:28px;
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+   white-space:nowrap;
+   background-color:white;
+   padding:4px;
+   display: none;
+}
+.search:hover .tooltip{
+    display:block;
+}
+.vedio{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+.vedio iframe{
+    border-radius:20px;
 }

@@ -5,16 +5,35 @@
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="body.css">
         <script src="script.js" defer></script>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <style>
+            #footer{
+                display:flex;
+                justify-content: space-around;
+                align-items: center;
+            }
+        </style>
     </head>
     <body>
-        <div class="header">
+
+        <header class="header">
             <div>
                 <img src="images/WhatsApp Image 2026-12-08 at 2.49.51 PM.jpeg" alt="my logo" class="logo">
                 <p>Diya</p>
             </div>
-            <input class="inp" type="text" placeholder="search"/>
+            <div class="search">
+                <input class="inp" type="text" placeholder="search"/>
+                <div class="tooltip">search</div>
+            </div>
+            <div>
             <img src="cart" alt="cart">
-        </div>
+            <a href="kurta.html" style="color:beige">kurta</a>
+            <a href="saree.html" style="color:beige">saree</a>
+            <a href="shirt.html" style="color:beige">shirt</a>
+            <a href="croptop.html" style="color:beige">croptop</a>
+            </div>
+        </header>
+        <main>
         <div class="images">
             <div>
                 <a href="kurta.html">
@@ -51,11 +70,25 @@
                 <p>shirts</p>
             </div>
         </div>
+        <p style="font:20px solid black;  text-align:center;">to know more about us</p>
+        <div class="vedio">
+        <iframe width="500" height="300" src="https://www.youtube.com/embed/_uqM170pxsY" title="know about us">
+            
+        </iframe>
+        <iframe src="https://maps.app.goo.gl/PSFKJXXL1sM9NVRR9?g_st=aw" width="500" height="300"></iframe>
+        </div>
 
-        <div style="text-align:center">
+        <section style="text-align:center">
             <strong><b>About Us:</b></strong>
             <p class="end">DIYA</p>
             <p class="end">Wear your Confidence</p>
-        </div>
+            <p class="end">for any <span class="word">queries:</span>n230210@rguktn.ac.in</p>
+        </section>
+        <footer id="footer">
+            <p>Diya fashions</p>
+            <p>copyright <span id="year"></span></p>
+        </footer>
+        </main>
+
     </body>
 </html>

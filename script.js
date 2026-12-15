@@ -1,7 +1,2 @@
-alert("welcome");
-console.log("hello");
-console.log(100);
-let price=599;
-price=699;
-console.log(price);
-const brand="diya"
+let y=document.getElementById("year");
+y.textcontent=new Date().getFullYear();
