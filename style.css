@@ -71,3 +71,12 @@
 .vedio iframe{
     border-radius:20px;
 }
+.ve{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:30px;
+}
+.ve vedio{
+    border-radius:20px;
+}
