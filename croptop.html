@@ -4,6 +4,7 @@
         <title>Diya fashion store</title>
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="body.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
         <div class="header">
@@ -12,7 +13,10 @@
                 <p>Diya</p>
             </div>
             <input class="inp" type="text" placeholder="search"/>
-            <img src="cart" alt="cart">
+            <a href="#cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart = <span id="count">0</span>
+            </a>
         </div>
         <div class="images">
             <div>

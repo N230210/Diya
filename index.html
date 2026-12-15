@@ -33,7 +33,11 @@
             </div>
             <div class="nav">
             <i class="fa-solid fa-house"></i>
-            <p>cart: <span class="count">0</span></p>
+            <a href="#cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart = <span id="count">0</span>
+            </a>
+            <button id="theme">mode</button>
             <a href="kurta.html" style="color:beige">kurta</a>
             <a href="saree.html" style="color:beige">saree</a>
             <a href="shirt.html" style="color:beige">shirt</a>
@@ -41,10 +45,11 @@
             </div>
         </header>
         <main>
-        <audio autoplay>
+        <audio id="bgmusic" loop>
             <source src="audio/WhatsApp Audio 2026-12-15 at 3.38.57 PM.mp3">
             your browser does not support this
         </audio>
+        <button id="musicbtn">play</button>
         <div class="images">
             <div>
                 <a href="kurta.html">
