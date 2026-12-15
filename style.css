@@ -85,3 +85,9 @@ i{
     color:white;
     margin:10px;
 }
+.nav{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:10px;
+}

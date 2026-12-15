@@ -4,3 +4,8 @@ body{
     padding-top:170px;
     font-family:'poppins',sans-serif;
 }
+body.dark{
+    background-color:black;
+    color:white;
+    
+}
